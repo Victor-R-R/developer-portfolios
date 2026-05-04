@@ -1680,6 +1680,7 @@ This repo can serve as inspiration for your portfolio!
 - [Vertanzil](https://vertanzil.github.io)
 - [Vibhor Arya](https://vibhorarya12.vercel.app)
 - [Victor Vento](https://victorvento.net) [Software Developer | .NET and JavaScript]
+- [Victor Rubia Rodriguez](https://portfolio-victor-ghs34q99x-victor-rubia-s-projects.vercel.app/) [Developer Full Stack]
 - [Vidushan Chooriyakumaran](https://vidu.sh/an)
 - [Vighnesh Raut](https://vighnesh153.dev)
 - [Vignesh Devendran](https://vigneshdevendran.pages.dev) [Software Developer | Python, Full Stack JavaScript/TypeSript, Ruby on Rails | FLOSS Enthusiast]
